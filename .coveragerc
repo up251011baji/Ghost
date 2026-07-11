@@ -1,0 +1,8 @@
+[run]
+relative_files = True
+source = qa_selenium/pages
+
+[paths]
+source =
+    qa_selenium/pages
+    */qa_selenium/pages
